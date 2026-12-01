@@ -21,7 +21,7 @@
     <tr>
       <td valign='top' align='left'>&nbsp;</td>
       <td valign='top' align='left'>&nbsp;</td>
-      <td valign='top' align='left'><b><ins>📍 1</ins></b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/GFIN/order'><kbd>GFIN 1:500</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/CRIS/order'><kbd>CRIS 1:12</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/HXHX/order'><kbd>HXHX 1:324</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/TRUG/order'><kbd>TRUG 1:5</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/VIVK/order'><kbd>VIVK 1:225</kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><ins>📍 1</ins></b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/GFIN/order'><kbd>GFIN 1:500</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/CRIS/order'><kbd>CRIS 1:12</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/HXHX/order'><kbd>HXHX 1:324</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/TRUG/order'><kbd>TRUG 1:5</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/VIVK/order'><kbd>VIVK 1:15</kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>2</b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/SVRE/order'><kbd>SVRE 1:3</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/TOVX/order'><kbd>TOVX 1:30</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/APLX/order'><kbd>APLX 1:12</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/ASTX/order'><kbd>ASTX 1:12</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/CLSX/order'><kbd>CLSX 1:14</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/FLYT/order'><kbd>FLYT 1:12</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/IREX/order'><kbd>IREX 1:12</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/OPEX/order'><kbd>OPEX 1:14</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/QNTU/order'><kbd>QNTU 1:12</kbd></a></nobr></td>
       <td valign='top' align='left'><b>3</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/0231Y0/order'><kbd><b>신영스팩12호</b></kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>4</b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/CAN/order'><kbd>CAN 1:25</kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
@@ -68,7 +68,7 @@
 
 > 🔹 **국내 공모주 상장** &nbsp;|&nbsp; 🔸 **미국 액면병합 (Reverse Split)** *(클릭 시 토스증권 이동)*
 
-<sub>*마지막 자동 갱신: 2026-12-01 00:05 KST (via Auto Sync)*</sub>
+<sub>*마지막 자동 갱신: 2026-12-01 20:00 KST (via Auto Sync)*</sub>
 
 <!-- CALENDAR:END -->
 
