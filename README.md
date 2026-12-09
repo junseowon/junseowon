@@ -31,8 +31,8 @@
       <td valign='top' align='left'><b><font color='#FF5722'>6</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>7</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>8</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b><ins>📍 9</ins></b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/CAPI/order'><kbd>CAPI 1:100</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/AAOG/order'><kbd>AAOG 1:50</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/AEHG/order'><kbd>AEHG 1:10</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/ASTG/order'><kbd>ASTG 1:10</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/AXTL/order'><kbd>AXTL 1:40</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/CBRG/order'><kbd>CBRG 1:40</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/CIEG/order'><kbd>CIEG 1:10</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/COHH/order'><kbd>COHH 1:10</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/FOMG/order'><kbd>FOMG 1:10</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/FPSX/order'><kbd>FPSX 1:20</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/SNDG/order'><kbd>SNDG 1:10</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/PRZO/order'><kbd>PRZO 1:20</kbd></a></nobr></td>
-      <td valign='top' align='left'><b>10</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>9</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><ins>📍 10</ins></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>11</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/0091L0/order'><kbd><b>엔키화이트햇</b></kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/BLNK/order'><kbd>BLNK 1:30</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/CETX/order'><kbd>CETX 1:6</kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b><font color='#03A9F4'>12</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
     </tr>
@@ -68,7 +68,7 @@
 
 > 🔹 **국내 공모주 상장** &nbsp;|&nbsp; 🔸 **미국 액면병합 (Reverse Split)** *(클릭 시 토스증권 이동)*
 
-<sub>*마지막 자동 갱신: 2026-12-09 20:00 KST (via Auto Sync)*</sub>
+<sub>*마지막 자동 갱신: 2026-12-10 00:05 KST (via Auto Sync)*</sub>
 
 <!-- CALENDAR:END -->
 
