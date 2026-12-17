@@ -41,14 +41,14 @@
       <td valign='top' align='left'><b>14</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>15</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>16</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b><ins>📍 17</ins></b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/DPU/order'><kbd>DPU 1:50</kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><ins>📍 17</ins></b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/MEGL/order'><kbd>MEGL 1:100</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/DPU/order'><kbd>DPU 1:50</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/PMAX/order'><kbd>PMAX 1:4</kbd></a></nobr><br>&nbsp;</td>
       <td valign='top' align='left'><b>18</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/0012G0/order'><kbd><b>다비오</b></kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/SCGL/order'><kbd>SCGL 1:100</kbd></a></nobr><br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b><font color='#03A9F4'>19</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
     </tr>
     <tr>
       <td valign='top' align='left'><b><font color='#FF5722'>20</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>21</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/A480200/order'><kbd><b>인터엑스</b></kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/BOLD/order'><kbd>BOLD 1:30</kbd></a></nobr><br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>22</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/A273940/order'><kbd><b>데스틴파워</b></kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>21</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/A480200/order'><kbd><b>인터엑스</b></kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/BOLD/order'><kbd>BOLD 1:30</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/KAPA/order'><kbd>KAPA 1:10</kbd></a></nobr><br>&nbsp;</td>
+      <td valign='top' align='left'><b>22</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/A273940/order'><kbd><b>데스틴파워</b></kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/IRE/order'><kbd>IRE 1:30</kbd></a></nobr><br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>23</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/0159M0/order'><kbd><b>엠디에스코리아</b></kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>24</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/0158J0/order'><kbd><b>제논</b></kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/JZ/order'><kbd>JZ 1:15</kbd></a></nobr><br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>25</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
@@ -68,7 +68,7 @@
 
 > 🔹 **국내 공모주 상장** &nbsp;|&nbsp; 🔸 **미국 액면병합 (Reverse Split)** *(클릭 시 토스증권 이동)*
 
-<sub>*마지막 자동 갱신: 2026-12-17 00:05 KST (via Auto Sync)*</sub>
+<sub>*마지막 자동 갱신: 2026-12-17 20:00 KST (via Auto Sync)*</sub>
 
 <!-- CALENDAR:END -->
 
