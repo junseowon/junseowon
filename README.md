@@ -48,9 +48,9 @@
     <tr>
       <td valign='top' align='left'><b><font color='#FF5722'>20</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>21</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b><ins>📍 22</ins></b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/A273940/order'><kbd><b>데스틴파워</b></kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/BOLD/order'><kbd>BOLD 1:30</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/IRE/order'><kbd>IRE 1:30</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/FRGT/order'><kbd>FRGT 1:3.75</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/IMTE/order'><kbd>IMTE 1:6</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/ZBAO/order'><kbd>ZBAO 1:30</kbd></a></nobr></td>
+      <td valign='top' align='left'><b><ins>📍 22</ins></b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/A273940/order'><kbd><b>데스틴파워</b></kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/AATD/order'><kbd>AATD 1:30</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/IRE/order'><kbd>IRE 1:30</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/FRGT/order'><kbd>FRGT 1:3.75</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/IMTE/order'><kbd>IMTE 1:6</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/ZBAO/order'><kbd>ZBAO 1:30</kbd></a></nobr></td>
       <td valign='top' align='left'><b>23</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/0159M0/order'><kbd><b>엠디에스코리아</b></kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>24</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/0158J0/order'><kbd><b>제논</b></kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/JZ/order'><kbd>JZ 1:15</kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>24</b><br><nobr>🔹 <a href='https://www.tossinvest.com/stocks/0158J0/order'><kbd><b>제논</b></kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>25</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b><font color='#03A9F4'>26</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
     </tr>
@@ -68,7 +68,7 @@
 
 > 🔹 **국내 공모주 상장** &nbsp;|&nbsp; 🔸 **미국 액면병합 (Reverse Split)** *(클릭 시 토스증권 이동)*
 
-<sub>*마지막 자동 갱신: 2026-12-22 00:05 KST (via Auto Sync)*</sub>
+<sub>*마지막 자동 갱신: 2026-12-22 20:00 KST (via Auto Sync)*</sub>
 
 <!-- CALENDAR:END -->
 
