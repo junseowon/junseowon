@@ -59,7 +59,7 @@
       <td valign='top' align='left'><b>28</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>29</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>30</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b><ins>📍 31</ins></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><ins>📍 31</ins></b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/OMSW/order'><kbd>OMSW 1:40</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/WHLR/order'><kbd>WHLR 1:5</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/ZTG/order'><kbd>ZTG 1:12</kbd></a></nobr><br>&nbsp;</td>
       <td valign='top' align='left'>&nbsp;</td>
       <td valign='top' align='left'>&nbsp;</td>
     </tr>
@@ -68,7 +68,7 @@
 
 > 🔹 **국내 공모주 상장** &nbsp;|&nbsp; 🔸 **미국 액면병합 (Reverse Split)** *(클릭 시 토스증권 이동)*
 
-<sub>*마지막 자동 갱신: 2026-12-31 00:05 KST (via Auto Sync)*</sub>
+<sub>*마지막 자동 갱신: 2026-12-31 20:00 KST (via Auto Sync)*</sub>
 
 <!-- CALENDAR:END -->
 
