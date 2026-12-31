@@ -3,7 +3,7 @@
 </div>
 
 <!-- CALENDAR:START -->
-### 🗓️ 2026년 12월 주식 & 공모주 캘린더
+### 🗓️ 2027년 1월 주식 & 공모주 캘린더
 
 <table>
   <thead>
@@ -21,45 +21,54 @@
     <tr>
       <td valign='top' align='left'>&nbsp;</td>
       <td valign='top' align='left'>&nbsp;</td>
-      <td valign='top' align='left'><b>1</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>2</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>3</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>4</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b><font color='#03A9F4'>5</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'>&nbsp;</td>
+      <td valign='top' align='left'>&nbsp;</td>
+      <td valign='top' align='left'>&nbsp;</td>
+      <td valign='top' align='left'><b><ins>📍 1</ins></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><font color='#03A9F4'>2</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
     </tr>
     <tr>
-      <td valign='top' align='left'><b><font color='#FF5722'>6</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><font color='#FF5722'>3</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>4</b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/RWT/order'><kbd>RWT 1:5</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/SRFM/order'><kbd>SRFM 1:6</kbd></a></nobr><br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>5</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>6</b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/BDRX/order'><kbd>BDRX 1:40</kbd></a></nobr><br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>7</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>8</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>9</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>10</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>11</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b><font color='#03A9F4'>12</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>8</b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/CHGG/order'><kbd>CHGG 1:10</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/JZ/order'><kbd>JZ 1:15</kbd></a></nobr><br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><font color='#03A9F4'>9</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
     </tr>
     <tr>
-      <td valign='top' align='left'><b><font color='#FF5722'>13</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><font color='#FF5722'>10</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>11</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>12</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>13</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>14</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>15</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>16</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>17</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>18</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b><font color='#03A9F4'>19</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><font color='#03A9F4'>16</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
     </tr>
     <tr>
-      <td valign='top' align='left'><b><font color='#FF5722'>20</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><font color='#FF5722'>17</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>18</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>19</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>20</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>21</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>22</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>23</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>24</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>25</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b><font color='#03A9F4'>26</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><font color='#03A9F4'>23</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
     </tr>
     <tr>
-      <td valign='top' align='left'><b><font color='#FF5722'>27</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b><font color='#FF5722'>24</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>25</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>26</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'><b>27</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>28</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
       <td valign='top' align='left'><b>29</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b>30</b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
-      <td valign='top' align='left'><b><ins>📍 31</ins></b><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/OMSW/order'><kbd>OMSW 1:40</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/WHLR/order'><kbd>WHLR 1:5</kbd></a></nobr><br><nobr>🔸 <a href='https://www.tossinvest.com/stocks/ZTG/order'><kbd>ZTG 1:12</kbd></a></nobr><br>&nbsp;</td>
+      <td valign='top' align='left'><b><font color='#03A9F4'>30</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+    </tr>
+    <tr>
+      <td valign='top' align='left'><b><font color='#FF5722'>31</font></b><br>&nbsp;<br>&nbsp;<br>&nbsp;<br>&nbsp;</td>
+      <td valign='top' align='left'>&nbsp;</td>
+      <td valign='top' align='left'>&nbsp;</td>
+      <td valign='top' align='left'>&nbsp;</td>
+      <td valign='top' align='left'>&nbsp;</td>
       <td valign='top' align='left'>&nbsp;</td>
       <td valign='top' align='left'>&nbsp;</td>
     </tr>
@@ -68,7 +77,7 @@
 
 > 🔹 **국내 공모주 상장** &nbsp;|&nbsp; 🔸 **미국 액면병합 (Reverse Split)** *(클릭 시 토스증권 이동)*
 
-<sub>*마지막 자동 갱신: 2026-12-31 20:00 KST (via Auto Sync)*</sub>
+<sub>*마지막 자동 갱신: 2027-01-01 00:05 KST (via Auto Sync)*</sub>
 
 <!-- CALENDAR:END -->
 
